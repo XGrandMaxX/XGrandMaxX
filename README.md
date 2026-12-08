@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://t.me/PBGJ241"><img src="https://img.shields.io/badge/Telegram-Write_me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="mailto:alex.max5568@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=alex.max5568@gmail.com"><img src="https://img.shields.io/badge/Email-alex.max5568%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://store.steampowered.com/app/4303930/Ashen_Swarm/"><img src="https://img.shields.io/badge/Steam-Ashen_Swarm-171a21?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
   <a href="https://kwork.ru/user/grandmax"><img src="https://img.shields.io/badge/Kwork-Client_reviews-FF6633?style=for-the-badge" alt="Kwork"></a>
 </p>
@@ -150,7 +150,7 @@
 <p align="center">
   <a href="https://t.me/PBGJ241"><img src="https://img.shields.io/badge/Book_a_free_call-%40PBGJ241-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Book a free call in Telegram"></a>
   &nbsp;
-  <a href="mailto:alex.max5568@gmail.com?subject=Unity%20lessons"><img src="https://img.shields.io/badge/Email-alex.max5568%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=alex.max5568@gmail.com&su=Unity%20lessons"><img src="https://img.shields.io/badge/Email-alex.max5568%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <!-- ============ FOOTER ============ -->
